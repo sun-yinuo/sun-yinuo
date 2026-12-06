@@ -1,6 +1,8 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=martin%40shanghai:~%24+whoami;%E7%A1%AC%E4%BB%B6+%2F+%E5%B5%8C%E5%85%A5%E5%BC%8F+%2F+%E5%90%8E%E7%AB%AF+%2F+%E6%95%B0%E5%AD%A6" alt="Typing SVG" />
+  <img src="./banner.svg" alt="Martin Banner" width="100%" />
 </div>
+
+<br/>
 
 <div align="center">
   <a href="https://x.com/martincuber404" target="_blank">
@@ -12,20 +14,42 @@
   <img src="https://img.shields.io/badge/QQ-2192519304-12B7F5?style=flat-square&logo=tencentqq&logoColor=white" alt="QQ" />
 </div>
 
-```yaml
-# profile.yml
-name: Martin (Sun Yinuo) 🏳️‍🌈
-location: 上海
-focus:
-  - 高速 PCB 设计（多层板 / 阻抗控制 / SI & PI 仿真）
-  - 嵌入式系统与电力电子（STM32 / RK3588 / GaN 电源）
-  - 后端开发与 Linux 运维（Java / Spring Boot / Ubuntu / TrueNAS）
-  - 数学分析与数理逻辑（用 Typst 编写系统笔记）
-off_keyboard:
-  - 公路车骑行 🚴
-  - 模拟飞行（A350）✈️
-  - 音游（舞萌 DX）🎵
+```text
+   __  __            _   _            martin@shanghai
+  |  \/  | __ _ _ __| |_(_)_ __       -------------------------------------------
+  | |\/| |/ _` | '__| __| | '_ \      Name     : Martin (Sun Yinuo) 🏳️‍🌈
+  | |  | | (_| | |  | |_| | | | |     Location : Shanghai, China
+  |_|  |_|\__,_|_|   \__|_|_| |_|     Hardware : High-Speed PCB / STM32 / RK3588 / GaN
+                                      Software : Java / Spring Boot / Ubuntu / TrueNAS
+                                      Math     : Real Analysis & Logic (Typst)
+                                      Hobbies  : Cycling 🚴 | MSFS A350 ✈️ | maimai 🎵
 ```
+
+<details>
+  <summary><code>❯ cat ~/.hardware_rig</code>（点击展开桌面与实验装备）</summary>
+  <br/>
+
+```yaml
+workstations:
+  - MacBook Air M4 (24GB) <== 40Gb/s Thunderbolt Bridge ==> MacBook Air M4 (16GB)
+  - Windows 11 PC (Altium Designer 25 / HyperLynx / MSFS 2024)
+homelab:
+  - Ubuntu 22.04 & 24.04 Servers (TeamCity CI/CD / Mihomo)
+  - TrueNAS Storage Pool
+bench:
+  - Oscilloscope (1MΩ + U.FL/IPEX-to-BNC probing)
+  - Hot-Air Rework & Hand-Soldering Station
+```
+</details>
+
+<details>
+  <summary><code>❯ ls -la ~/current_projects</code>（点击展开近期在折腾的坑）</summary>
+  <br/>
+
+- **Multi-layer High-Speed PCB**：6~12 层阻抗控制、盲埋孔/盘中孔、SI/PI 仿真（STM32MP157 / RK3588 / 240W GaN PD）
+- **MathAnalysisNotes**：用 Typst + CeTZ 从零编写的数学分析与数理逻辑系统笔记
+- **Backend & CI/CD**：Spring Boot 微服务与 TeamCity 自动化构建流水线
+</details>
 
 ---
 
@@ -67,6 +91,10 @@ off_keyboard:
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=sun-yinuo&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contrib" width="100%" />
 </div>
 
 <div align="center">
