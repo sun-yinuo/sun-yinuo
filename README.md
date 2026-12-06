@@ -2,9 +2,19 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=martin%40shanghai:~%24+whoami;%E7%A1%AC%E4%BB%B6+%2F+%E5%B5%8C%E5%85%A5%E5%BC%8F+%2F+%E5%90%8E%E7%AB%AF+%2F+%E6%95%B0%E5%AD%A6" alt="Typing SVG" />
 </div>
 
+<div align="center">
+  <a href="https://x.com/martincuber404" target="_blank">
+    <img src="https://img.shields.io/badge/X-@martincuber404-000000?style=flat-square&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="https://space.bilibili.com/627571677" target="_blank">
+    <img src="https://img.shields.io/badge/Bilibili-627571677-00A1D6?style=flat-square&logo=bilibili&logoColor=white" alt="Bilibili" />
+  </a>
+  <img src="https://img.shields.io/badge/QQ-2192519304-12B7F5?style=flat-square&logo=tencentqq&logoColor=white" alt="QQ" />
+</div>
+
 ```yaml
 # profile.yml
-name: Martin (Sun Yinuo)
+name: Martin (Sun Yinuo) 🏳️‍🌈
 location: 上海
 focus:
   - 高速 PCB 设计（多层板 / 阻抗控制 / SI & PI 仿真）
@@ -58,7 +68,10 @@ off_keyboard:
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=sun-yinuo&theme=github-dark-blue&hide_border=true&background=0D1117&locale=zh_Hans" alt="GitHub Streak" />
 </div>
-
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sun-yinuo&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sun-yinuo/sun-yinuo/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sun-yinuo/sun-yinuo/output/github-contribution-grid-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/sun-yinuo/sun-yinuo/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </div>
