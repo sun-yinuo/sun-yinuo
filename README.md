@@ -1,18 +1,64 @@
-<p align="center">
-    <!-- https://github.com/kyechan99/capsule-render -->
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=300&&section=header&text=Hi%20There&fontSize=90&fontAlign=50&fontAlignY=30&desc=I%20am%20Martin&descAlign=50&descSize=30&descAlignY=60&animation=twinkling" alt="Hi There" title="Hi There"/>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=martin%40shanghai:~%24+whoami;%E7%A1%AC%E4%BB%B6+%2F+%E5%B5%8C%E5%85%A5%E5%BC%8F+%2F+%E5%90%8E%E7%AB%AF+%2F+%E6%95%B0%E5%AD%A6" alt="Typing SVG" />
+</div>
+
+```yaml
+# profile.yml
+name: Martin (Sun Yinuo)
+location: 上海
+focus:
+  - 高速 PCB 设计（多层板 / 阻抗控制 / SI & PI 仿真）
+  - 嵌入式系统与电力电子（STM32 / RK3588 / GaN 电源）
+  - 后端开发与 Linux 运维（Java / Spring Boot / Ubuntu / TrueNAS）
+  - 数学分析与数理逻辑（用 Typst 编写系统笔记）
+off_keyboard:
+  - 公路车骑行 🚴
+  - 模拟飞行（A350）✈️
+  - 音游（舞萌 DX）🎵
+```
+
+---
+
+### `// 技术栈`
+
+**硬件与嵌入式**
+<p>
+  <img src="https://img.shields.io/badge/Altium_Designer-A5915F?style=flat-square&logo=altiumdesigner&logoColor=white" />
+  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white" />
 </p>
 
-<p align="center">
-<img width="400" src="https://github-readme-stats.vercel.app/api?username=sun-yinuo&theme=transparent&show_icons=true&hide_border=true&show=reviews,discussions_started&hide_title=true&hide=contribs&number_format=long&count_private=true" alt="Profile Stats" title="Profile Stats" />
-<img width="400" src="https://github-readme-streak-stats-xiaokang2022.vercel.app?user=sun-yinuo&theme=transparent&hide_border=true" alt="Streak Stats" title="Streak Stats" />
+**软件与基础设施**
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 </p>
 
-<p align="center">
-<img align="center"   src="https://skillicons.dev/icons?i=clion,cmake,c,git,idea,java,md,mongodb,mysql,redis,spring,ts,vue,ubuntu,py,pnpm,powershell,npm,nodejs&theme=light" />
+**排版与工具**
+<p>
+  <img src="https://img.shields.io/badge/Typst-239DAD?style=flat-square&logo=typst&logoColor=white" />
+  <img src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white" />
+  <img src="https://img.shields.io/badge/CLion-000000?style=flat-square&logo=clion&logoColor=white" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white" />
 </p>
 
+---
 
-<p align="center">
-<img width="800" src="https://github-readme-activity-graph.vercel.app/graph?username=sun-yinuo&theme=github-compact&hide_border=true&area=true" />
-</p>
+### `// 活跃度`
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=sun-yinuo&theme=github-dark-blue&hide_border=true&background=0D1117&locale=zh_Hans" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sun-yinuo&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
+</div>
